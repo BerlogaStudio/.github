@@ -5,6 +5,7 @@
 **We build gaming servers and the tools behind them**
 
 [![Website](https://img.shields.io/badge/berloga.dev-website-black?style=flat-square)](https://berloga.dev)
+[![Telegram](https://img.shields.io/badge/@BerlogaDev-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/BerlogaDev)
 
 </div>
 
@@ -14,10 +15,18 @@ Berloga Studio is a small team building gaming communities from the ground up �
 
 ## Projects
 
-| Project | Description | Website |
-|---------|-------------|---------|
-| 🧱 **BerlogaCraft** | A network of modded Minecraft servers with custom modpacks, complex crafting systems, and full Russian localization | [berlogacraft.net](https://berlogacraft.net) |
-| 🔫 **BerlogaRust** | A Rust game server with custom plugins and automated server management | [berlogarust.net](https://berlogarust.net) |
+| Project | Description | Website | Telegram |
+|---------|-------------|---------|----------|
+| 🧱 **BerlogaCraft** | A network of modded Minecraft servers with custom modpacks, complex crafting systems, and full Russian localization | [berlogacraft.net](https://berlogacraft.net) | [@BerlogaCraft](https://t.me/BerlogaCraft) |
+| 🔫 **BerlogaRust** | A Rust game server with custom plugins and automated server management | [berlogarust.net](https://berlogarust.net) | [@BerlogaRust](https://t.me/BerlogaRust) |
+
+## Telegram bots
+
+| Bot | Description |
+|-----|-------------|
+| 🎧 [@BerlogaNowBot](https://t.me/BerlogaNowBot) | Send any song as an audio file to any chat, or share what you've been listening to (Spotify, Last.fm, Yandex Music) |
+| 📥 [@BerlogaSaveBot](https://t.me/BerlogaSaveBot) | Download videos from YouTube, TikTok, Instagram, X and 1000+ other sites |
+| 🌿 [@BerlogaDetoxBot](https://t.me/BerlogaDetoxBot) | Digital detox: deletes incoming video links and files via Telegram Business |
 
 ## Stack
 
@@ -55,6 +64,6 @@ Berloga Studio is a small team building gaming communities from the ground up �
 
 <div align="center">
 
-Get in touch via [berloga.dev](https://berloga.dev)
+Get in touch via [berloga.dev](https://berloga.dev) · News in Telegram: [@BerlogaDev](https://t.me/BerlogaDev)
 
 </div>
