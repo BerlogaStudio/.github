@@ -64,6 +64,6 @@ Berloga Studio is a small team building gaming communities from the ground up �
 
 <div align="center">
 
-Get in touch via [berloga.dev](https://berloga.dev) · News in Telegram: [@BerlogaDev](https://t.me/BerlogaDev)
+Get in touch via [berloga.dev](https://berloga.dev) · All our projects: [@BerlogaDev](https://t.me/BerlogaDev)
 
 </div>
