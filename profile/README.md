@@ -53,7 +53,7 @@ Berloga Studio is a small team building gaming communities from the ground up â€
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Dokploy](https://img.shields.io/badge/Dokploy-000000?style=flat-square)
-![Pterodactyl](https://img.shields.io/badge/Pterodactyl-0E4688?style=flat-square)
+![Pelican](https://img.shields.io/badge/Pelican-0E4688?style=flat-square)
 ![Uptime Kuma](https://img.shields.io/badge/Uptime_Kuma-5CDD8B?style=flat-square)
 
 **Game Dev**
